@@ -1,1 +1,3 @@
 Exercise form photos from free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under The Unlicense.
+
+w_birddog, w_latstretch, w_doorway: AI-generated (Google Gemini image model) for this app.
