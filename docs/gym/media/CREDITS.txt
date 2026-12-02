@@ -4,10 +4,10 @@ Exercise form media for the workout app
 AI-generated (Google Gemini image generation, Dec 2026), one consistent style:
 same model, dark gym, 3/4 side view, 1:1, no logos or text. Generated for this
 app; no third-party rights.
-  c_cpress, c_cross, d_fly, d_incline, d_press, f_bridge, m_shp, w_armcircle, w_birddog, w_calfstretch, w_doorway, w_fig4, w_fr_calf, w_fr_glute, w_fr_ham, w_fr_quad, w_fr_tspine, w_ham, w_hipflexor, w_legswing_front, w_legswing_side, w_neck, w_openbook, w_row
+  c_cpress, c_cross, c_face, c_rcurl, c_straight, d_csrow, d_fly, d_goblet, d_hammer, d_incline, d_lat, d_press, d_rdelt, d_rdl, d_shp, d_skull, f_bridge, m_curl, m_dip, m_latm, m_le, m_row, m_shp, m_trow, w_armcircle, w_birddog, w_calfstretch, w_doorway, w_fig4, w_fr_calf, w_fr_glute, w_fr_ham, w_fr_quad, w_fr_tspine, w_ham, w_hipflexor, w_latstretch, w_legswing_front, w_legswing_side, w_neck, w_openbook, w_row
 
 Older images still in use (to be replaced with the new style when Gemini's
 daily image limit resets). These are a mix of public-domain photos from the
 free-exercise-db project (github.com/yuhonas/free-exercise-db, Unlicense /
 public domain; source names in index.json) and a few earlier Gemini images:
-  d_shp, d_lat, c_lat, c_face, d_rdelt, m_latm, c_straight, m_row, d_csrow, m_trow, m_curl, d_hammer, c_rcurl, m_dip, c_push, c_ohext, d_skull, m_lp, m_le, d_goblet, m_lc, d_rdl, g_hipext, m_glute, m_abd, m_hipthrust, m_calf, d_calf, m_crunch, c_pallof, b_stepup, f_sideplank, f_plank, f_deadbug, w_fr_lat, w_extrot, w_latstretch
+  c_lat, c_push, c_ohext, m_lp, g_hipext, m_glute, m_abd, m_hipthrust, m_calf, d_calf, m_crunch, c_pallof, b_stepup, f_sideplank, f_plank, f_deadbug, w_fr_lat, w_extrot, m_lc
