@@ -4,7 +4,7 @@ Exercise form media for the workout app
 AI-generated (Google Gemini image generation, Dec 2026), one consistent style:
 same model, dark gym, 3/4 side view, 1:1, no logos or text. Generated for this
 app; no third-party rights.
-  b_stepup, c_cpress, c_cross, c_face, c_pallof, c_push, c_rcurl, c_straight, d_calf, d_csrow, d_fly, d_goblet, d_hammer, d_incline, d_lat, d_press, d_rdelt, d_rdl, d_shp, d_skull, f_bridge, f_deadbug, f_plank, f_sideplank, m_abd, m_calf, m_crunch, m_curl, m_dip, m_glute, m_latm, m_lc, m_le, m_lp, m_row, m_shp, m_trow, w_armcircle, w_birddog, w_calfstretch, w_doorway, w_extrot, w_fig4, w_fr_calf, w_fr_glute, w_fr_ham, w_fr_lat, w_fr_quad, w_fr_tspine, w_ham, w_hipflexor, w_latstretch, w_legswing_front, w_legswing_side, w_neck, w_openbook, w_row
+  b_latstep, b_stepdown, b_stepknee, b_stepup, c_abduct, c_cpress, c_cross, c_face, c_hkrow, c_pallof, c_push, c_rcurl, c_straight, d_calf, d_csrow, d_floorpress, d_fly, d_goblet, d_hammer, d_incline, d_lat, d_latlunge, d_plate_front, d_press, d_pushup, d_rdelt, d_rdl, d_revlunge, d_shp, d_skull, d_split, d_squeeze, d_srdl, d_traise, d_walklunge, f_bridge, f_deadbug, f_plank, f_sideplank, f_wallsit, kb_fsquat, kb_rdl, m_abd, m_calf, m_crunch, m_curl, m_dip, m_glute, m_latm, m_lc, m_le, m_lp, m_row, m_shp, m_trow, w_armcircle, w_birddog, w_calfstretch, w_doorway, w_extrot, w_fig4, w_fr_calf, w_fr_glute, w_fr_ham, w_fr_lat, w_fr_quad, w_fr_tspine, w_ham, w_hipflexor, w_latstretch, w_legswing_front, w_legswing_side, w_neck, w_openbook, w_row
   (w_fr_calf, w_fr_glute, w_fr_ham, w_fr_quad, w_fr_tspine still carry text/arrow
   overlays and are queued for redraw; m_calf has 2 frames so far.)
 
