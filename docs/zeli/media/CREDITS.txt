@@ -13,3 +13,5 @@ daily image limit resets). Public-domain photos from the free-exercise-db
 project (github.com/yuhonas/free-exercise-db, Unlicense / public domain;
 source names in index.json):
   c_lat, c_ohext, g_hipext, m_hipthrust
+
+Videos (media/video/<id>.mp4): AI-generated with Google Gemini (Veo), 2026-12-11: c_pallof, d_csrow
