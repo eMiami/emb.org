@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Returning to the app</title>
+<style>body{font:17px -apple-system,system-ui,sans-serif;margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;box-sizing:border-box}a{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-weight:600}a[hidden]{display:none}</style>
+</head>
+<body>
+<main>
+<p>Returning to the app…</p>
+<a id="open" href="#" hidden>Open eFitness</a>
+<noscript><p>Turn on JavaScript, or go back to the eFitness app to finish connecting.</p></noscript>
+</main>
+<script>
+(function(){
+  var m = location.pathname.match(/^\/connect\/([^\/]+)\/callback\/?$/), p = m && m[1];
+  if(!p || !/^[a-z0-9-]{1,20}$/.test(p)) return;
+  var url = "efitness://connect/" + p + location.search, a = document.getElementById("open");
+  a.href = url; a.hidden = false;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>
