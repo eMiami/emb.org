@@ -16,3 +16,4 @@ Videos (media/video/<id>.mp4): AI-generated with Google Gemini (Veo), 2026-12-11
 Videos f_sideplank (Gemini Veo, 2026-12-12)
 Videos c_lat, c_cross, m_latm (Gemini Veo, 2026-12-15)
 Videos added 2026-12-16 (same method): d_rdelt, d_goblet
+Videos added 2026-12-17 (same method): d_press, d_incline
