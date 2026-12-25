@@ -23,3 +23,4 @@ Pictures added 2026-12-24 (Gemini, same method): d_rdelt, w_stick_pass, db_front
 Pulled 2026-12-24 (frame check failed): f_plankpull and d_rdelt pictures replaced by written-steps cards; d_rdelt and c_cross clips removed (originals in research/media-pulled-2026-12-24/)
 Stock photos 2026-12-24 (Unsplash License, no attribution required): w_incline by Mike Cox (unsplash.com/photos/06EpjZiMz_E); w_bike by James Li (unsplash.com/photos/bNoFkipzZTY)
 Redrawn 2026-12-25 (Gemini, AI-made): w_fr_tspine (arms crossed, no text).
+Pictures added 2026-12-25 (Gemini, AI-made, same method): kb_dead, bd_apart, bd_walk, pl_svend, f_revcrunch, c_chop_hl, c_chop_lh, w_quadstretch, w_stick_ohs (w_quadstretch replaces an old stock photo of a different exercise)
