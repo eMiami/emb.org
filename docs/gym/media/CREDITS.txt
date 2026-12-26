@@ -19,6 +19,7 @@ Videos added 2026-12-16 (same method): d_rdelt, d_goblet
 Videos added 2026-12-17 (same method): d_press, d_incline
 Videos added 2026-12-18 (same method): d_rdl, m_lp, c_face
 Videos added 2026-12-19 (same method): d_shp
+Videos added 2026-12-26 (same method): w_fr_tspine, m_le
 Pictures added 2026-12-24 (Gemini, same method): d_rdelt, w_stick_pass, db_front_raise, f_hollow, w_hug, w_xbody, w_sidereach, w_adductor, w_stick_trot, w_stick_side, w_stick_ext, w_stick_reach, w_stick_hinge, w_stick_lunge, w_stick_wrist, w_stick_ir
 Pulled 2026-12-24 (frame check failed): f_plankpull and d_rdelt pictures replaced by written-steps cards; d_rdelt and c_cross clips removed (originals in research/media-pulled-2026-12-24/)
 Stock photos 2026-12-24 (Unsplash License, no attribution required): w_incline by Mike Cox (unsplash.com/photos/06EpjZiMz_E); w_bike by James Li (unsplash.com/photos/bNoFkipzZTY)
